@@ -1,6 +1,6 @@
 Its the Friday Night Gypsy github page.
  
-Where you can download the beta version of the mod.
+[download link for the game](https://gamebanana.com/mods/503597).
 !
 
 
