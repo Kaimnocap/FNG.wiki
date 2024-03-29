@@ -2,6 +2,8 @@
 
 Its the Friday Night Gypsy BETA Github page.
 
+Week1 is done with some bugs and not balanced.
+
 [Download Link](https://gamebanana.com/mods/503597)
 
  
