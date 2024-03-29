@@ -1,6 +1,6 @@
 Its the Friday Night Gypsy BETA Github page.
  
-[[url="https://gamebanana.com/mods/503597"][img]https://gamebanana.com/mods/embeddables/503597?type=medium[/img][/url].](https://gamebanana.com/mods/embeddables/503597?type=medium)
+https://gamebanana.com/mods/embeddables/503597?type=medium
 
 
 
